@@ -1,0 +1,16 @@
+## Build outputs
+bin/
+obj/
+
+## IDE
+.vs/
+*.user
+*.suo
+
+## Log files
+*.txt
+
+## OS
+Thumbs.db
+Desktop.ini
+.DS_Store
